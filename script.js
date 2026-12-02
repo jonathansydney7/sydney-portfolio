@@ -8,7 +8,11 @@ if (savedTheme === "dark") {
 if (themeToggle) {
     const updateThemeButton = () => {
         const isDark = document.body.classList.contains("dark-theme");
-        themeToggle.textContent = isDark ? "Light mode" : "Dark mode";
+        const label = themeToggle.querySelector(".theme-toggle-label");
+        const icon = themeToggle.querySelector(".theme-toggle-icon");
+
+        label.textContent = isDark ? "Light mode" : "Dark mode";
+        icon.textContent = isDark ? "☼" : "☾";
         themeToggle.setAttribute("aria-pressed", String(isDark));
     };
 
