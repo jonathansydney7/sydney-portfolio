@@ -389,6 +389,7 @@ main {
 
 .focus-card,
 .project-card,
+.social-channel-card,
 .content-panel,
 .project-detail,
 .game-placeholder,
@@ -400,7 +401,8 @@ main {
 }
 
 .focus-card,
-.project-card {
+.project-card,
+.social-channel-card {
     padding: 1.35rem;
 }
 
@@ -426,6 +428,62 @@ main {
 
 .home-projects .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.social-channel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.social-channel-card {
+    display: flex;
+    min-height: 290px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.social-channel-icon {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    margin-bottom: 1.25rem;
+    place-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background: var(--surface-muted);
+    color: var(--detail-accent);
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.social-channel-card .project-type {
+    color: var(--detail-accent);
+}
+
+.social-channel-card h2 {
+    margin: 0.6rem 0;
+    color: var(--heading-color);
+    font-size: 1.7rem;
+}
+
+.creator-page .page-intro h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+
+.creator-page .page-intro h1 span {
+    color: var(--detail-accent);
+    font-style: italic;
+}
+
+.social-channel-card p:not(.project-type) {
+    margin-bottom: 1.5rem;
+    color: var(--muted-color);
+}
+
+.social-channel-card .button {
+    margin-top: auto;
 }
 
 .project-card {
@@ -688,6 +746,10 @@ main {
     }
 
     .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    .social-channel-grid {
         grid-template-columns: 1fr;
     }
 }
